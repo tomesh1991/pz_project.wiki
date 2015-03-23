@@ -10,6 +10,10 @@
 4. Odpowiednie przetwarzanie i analiza danych w celu wysłania ich do aplikacji klienckiej,
 
 
+
+
+
+
 #### Metody
 ***
 
