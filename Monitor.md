@@ -1,4 +1,4 @@
-### Główne informacje
+Główne informacje
 
 **Monitor jest głównym systemem działającym w aplikacji który odpowiada za:**
 
