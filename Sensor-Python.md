@@ -11,6 +11,6 @@ Sensor będzie wymagał użycia szeregu bibliotek python'a:
 **UDP**:     biblioteka standardowa  
 **Json**:    biblioteka standardowa  
 **REST**:    biblioteka standardowa  
-**Sensory**: PySensors 0.0.3  
+**Sensory**: PySensors 0.0.3 (lub alternatywnie standardowych takich jak: platform, socket, etc.)
 
 Używamy pythona w wersji **2.7.9**!
