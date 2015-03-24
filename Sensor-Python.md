@@ -14,3 +14,7 @@ Sensor będzie wymagał użycia szeregu bibliotek python'a:
 **Sensory**: PySensors 0.0.3 (lub alternatywnie standardowych takich jak: platform, socket, etc.)
 
 Używamy pythona w wersji **2.7.9**!
+
+## Przydatne linki
+https://docs.python.org/2/library/platform.html
+https://docs.python.org/2/library/socket.html
