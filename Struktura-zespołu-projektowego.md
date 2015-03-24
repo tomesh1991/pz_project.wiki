@@ -6,3 +6,4 @@
 |Stanik Krzysztof| Technical Leader | Opieka nad repozytorium kodu, pomaganie innym członkom zespołu w razie problemów, integracja modułów systemu|
 |Łukasz Pawlik|Software Engineer|implementacja sensor Python|
 |Wojciech Biduś|Software Engineer|Aplikacja kliencka - Desktop|
+|Robert Gaca|Software Engineer| Monitor - REST|
