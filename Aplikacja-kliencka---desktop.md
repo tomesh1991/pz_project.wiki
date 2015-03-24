@@ -8,10 +8,6 @@
 3. Wyświetla podsumowania
 4. W sumie nie wiem co tam jeszcze
 
-#### Metody
+#### Technologie
 ***
-
-**GET**
-
-* ....
-* ....
+Aplikacja tylko na windows, napisana w C#. Oparta na WPF, więc do wykresów pewnie będzie oxyplot.
