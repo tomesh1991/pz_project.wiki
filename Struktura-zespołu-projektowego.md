@@ -1,6 +1,6 @@
-Role w zespole:
+# Role w zespole:
 
-|Imię i Nazwisko | Pozycja | Odpowiedzialność|
+|Imię i Nazwisko | Rola | Odpowiedzialność|
 |----------------|---------|-----------------|
-|Skórewicz Dawid | Team leader | Rozdzielanie zadań|
-|Stanik Krzysztof| Technical Leader|Opieka nad repozytorium kodu, pomaganie innym członkom zespołu w razie problemów, integracja systemu modułów systemu|
+|Skórewicz Dawid | Team leader | Rozdzielanie zadań |
+|Stanik Krzysztof| Technical Leader | Opieka nad repozytorium kodu, pomaganie innym członkom zespołu w razie problemów, integracja modółów systemu|
