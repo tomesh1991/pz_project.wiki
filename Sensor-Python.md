@@ -17,4 +17,5 @@ Używamy pythona w wersji **2.7.9**!
 
 ## Przydatne linki
 https://docs.python.org/2/library/platform.html
+
 https://docs.python.org/2/library/socket.html
