@@ -1,0 +1,8 @@
+# Baza danych 
+
+## Rola
+Baza danych jest magazynem informacji na temat użytkowników systemu i monitorowanych maszyn, a także zbiorem danych archiwalnych dotyczących pomiarów.
+Po stronie bazy danych znajduje się również agregacja pomiarów.
+
+## Technologia
+MSSQL/MySQL
