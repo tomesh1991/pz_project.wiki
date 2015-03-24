@@ -7,4 +7,4 @@
 |Łukasz Pawlik|Software Engineer|implementacja sensor Python|
 |Wojciech Biduś|Software Engineer|Aplikacja kliencka - Desktop|
 |Robert Gaca|Software Engineer| Monitor - REST|
-|Tomasz Juszkiewicz|Database Engineer|Baza danych MSSQL, moduł dostępu do bazy danych|
+|Tomasz Juszkiewicz|Database Engineer|Baza danych, moduł dostępu do DB dla monitora. Redakcja wiki|
