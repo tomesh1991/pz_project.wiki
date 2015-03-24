@@ -2,5 +2,5 @@
 
 |Imię i Nazwisko | Rola | Odpowiedzialność|
 |----------------|---------|-----------------|
-|Skórewicz Dawid | Team leader | Rozdzielanie zadań |
+|Skórewicz Dawid | Team leader | Rozdzielanie zadań, sensor Python, nadzorowanie prac, koordynacja |
 |Stanik Krzysztof| Technical Leader | Opieka nad repozytorium kodu, pomaganie innym członkom zespołu w razie problemów, integracja modułów systemu|
