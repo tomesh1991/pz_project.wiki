@@ -8,4 +8,5 @@
 |Wojciech Biduś|Software Engineer|Aplikacja kliencka - Desktop|
 |Robert Gaca|Software Engineer| Monitor - REST|
 |Krzysztof Kozłowski|Software Engineer| Monitor|
+|Marcin Pabian|Software Engineer| Monitor|
 |Tomasz Juszkiewicz|Database Engineer|Baza danych, moduł dostępu do DB dla monitora. Redakcja wiki|
