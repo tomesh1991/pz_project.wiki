@@ -26,7 +26,7 @@ Zbiór metod umożliwiających jedynie pobranie danych do odczytu, tj. już skon
 
 Sprawdzenie po ID obciążenia konkretnej maszyny.
 Wylistowanie wszystkich maszyn 
-**POST**
+**GET**
 * Hosts - wszystkie hosty
 * Hosts/id - szczegóły hosta
 * Ram - 100 ostatnich pomiarów RAM
