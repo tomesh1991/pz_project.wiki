@@ -35,6 +35,10 @@ Wylistowanie wszystkich maszyn
 * CPU/id pomiar CPU dla hosta o id
 * Resources 100 ostatnich pomiarów
 * Resources/id 100 ostatnich pomiarów dla hosta
+* Measurements lista pimiarów szczegółowych (opis) bez wartości
+* Measurements/id pomiar złożony dla wszystkich hostów
+* Measurements/id/id pomiar złożony dla hosta
+
 
 **POST**
 Zbiór metod umożliwiających wprowadzanie własnych danych : 
