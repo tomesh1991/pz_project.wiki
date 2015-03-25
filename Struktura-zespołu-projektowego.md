@@ -10,3 +10,4 @@
 |Krzysztof Kozłowski|Software Engineer| Monitor|
 |Marcin Pabian|Software Engineer| Monitor|
 |Tomasz Juszkiewicz|Database Engineer|Baza danych, moduł dostępu do DB dla monitora. Redakcja wiki|
+|Rafał Kantor|Web developer|Klient webowy, wsparcie w kwestii REST|
