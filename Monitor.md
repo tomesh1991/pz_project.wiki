@@ -26,9 +26,19 @@ Zbiór metod umożliwiających jedynie pobranie danych do odczytu, tj. już skon
 
 Sprawdzenie po ID obciążenia konkretnej maszyny.
 Wylistowanie wszystkich maszyn 
-
-* ....
-* ....
+Users
+Sensors
+Hosts
+Ram
+Cpu
+* Hosts - wszystkie hosty
+* Hosts/id - szczegóły hosta
+* Ram - 100 ostatnich pomiarów RAM
+* Ram/id pomiar Ram dla hosta o id
+* CPU- 100 ostatnich pomiarów CPU
+* CPU/id pomiar CPU dla hosta o id
+* Resources 100 ostatnich pomiarów
+* Resources/id 100 ostatnich pomiarów dla hosta
 
 **POST**
 Zbiór metod umożliwiających wprowadzanie własnych danych : 
