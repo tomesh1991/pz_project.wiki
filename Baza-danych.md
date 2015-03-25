@@ -6,9 +6,9 @@ Po stronie bazy danych znajduje się również agregacja danych pomiarowych.
 Microsoft SQL Server
 
 #### Struktura 
-Users
-Sensors
-Hosts
-Ram
-Cpu
-
+* Users
+* Hosts
+* Ram
+* Cpu
+* Measurements
+* Sensors?
