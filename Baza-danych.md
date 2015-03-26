@@ -7,7 +7,7 @@ Po stronie bazy danych znajduje się również agregacja danych pomiarowych.
 Microsoft SQL Server
 
 #### Struktura
-Struktura tabel i kolumn: 
+Propozycja struktury tabel i kolumn: 
 * users - użytkownicy
     + id 
     + login
@@ -36,5 +36,6 @@ Struktura tabel i kolumn:
     + id
     + timestamp
     + event
+
 #### Funkcje/procedury
 TO DO...
