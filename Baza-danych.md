@@ -5,10 +5,23 @@ Po stronie bazy danych znajduje się również agregacja danych pomiarowych.
 #### Technologia
 Microsoft SQL Server
 
-#### Struktura 
-* Users
-* Hosts
-* Ram
-* Cpu
-* Measurements
-* Sensors?
+#### Struktura
+Struktura tabel i kolumn: 
+* users
+    + id 
+    + login
+    + password (hasz MD5 lub SHA)
+    + mail
+    + superuser
+    + status
+* hosts
+    + id
+    + name
+    + ip_addr
+    + status
+* measurements
+    + id
+    + host_id
+    + timestamp
+    + load_cpu
+    + load_mem
