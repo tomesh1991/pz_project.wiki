@@ -1,5 +1,6 @@
 #### Rola
 Baza danych jest magazynem informacji na temat użytkowników systemu i monitorowanych maszyn, a także zbiorem danych archiwalnych dotyczących pomiarów.
+Przechowywane są również widoki zdefiniowane przez użytkowników systemu oraz log wydarzeń (zmiany na bazie danych, logowania użytkowników itp.).
 Po stronie bazy danych znajduje się również agregacja danych pomiarowych.
 
 #### Technologia
@@ -31,6 +32,9 @@ Struktura tabel i kolumn:
     + type
     + view_query
     + status
-
+* syslog (log systemu)
+    + id
+    + timestamp
+    + event
 #### Funkcje/procedury
 TO DO...
