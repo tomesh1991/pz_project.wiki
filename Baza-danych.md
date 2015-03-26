@@ -25,11 +25,12 @@ Struktura tabel i kolumn:
     + timestamp
     + load_cpu
     + load_mem
-* filters (filtry użytkowników)
+* views (widoki zdefiniowane przez użytkowników)
     + id
     + user_id
     + type
-    + filter
+    + view_query
+    + status
 
 #### Funkcje/procedury
 TO DO...
