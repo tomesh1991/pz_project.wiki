@@ -10,7 +10,7 @@ Struktura tabel i kolumn:
 * users - użytkownicy
     + id 
     + login
-    + password (hasz MD5 lub SHA)
+    + password (hasz SHA-3)
     + mail
     + superuser
     + status
