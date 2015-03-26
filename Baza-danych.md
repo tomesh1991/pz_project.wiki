@@ -7,21 +7,29 @@ Microsoft SQL Server
 
 #### Struktura
 Struktura tabel i kolumn: 
-* users
+* users - użytkownicy
     + id 
     + login
     + password (hasz MD5 lub SHA)
     + mail
     + superuser
     + status
-* hosts
+* hosts - maszyny (sensory)
     + id
     + name
     + ip_addr
     + status
-* measurements
+* measurements (pomiary)
     + id
     + host_id
     + timestamp
     + load_cpu
     + load_mem
+* filters (filtry użytkowników)
+    + id
+    + user_id
+    + type
+    + filter
+
+#### Funkcje/procedury
+TO DO...
