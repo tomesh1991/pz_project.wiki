@@ -28,10 +28,95 @@ Sprawdzenie po ID obciążenia konkretnej maszyny.
 Wylistowanie wszystkich maszyn 
 
 * Hosts - wszystkie hosty
+Używane : GET
+URI: 
+{home}/hosts/
+
+Odpowiedź (JSON):
+
+{"name" : "mainmonitor", "href" : "http://10.0.0.1/hosts/"[
+  { "hostid" : "1", "hostname": "h1", "href" : "http://10.0.1.100/hosts/h1"},
+  { "hostid" : "2", "hostname": "h2", "href" : "http://10.0.1.101/hosts/h2"},
+  { "hostid" : "3", "hostname": "h3", "href" : "http://10.0.1.103/hosts/h3"} ]
+}  
+
 * Hosts/id - szczegóły hosta
-* Ram - 100 ostatnich pomiarów RAM
-* Ram/id pomiar Ram dla hosta o id
-* CPU- 100 ostatnich pomiarów CPU
+Używane : GET
+URI: 
+{home}/hosts/{id}
+
+Odpowiedź (JSON):
+
+ {"hostid" : "1", "hostname": "{id}", "href" : "http://10.0.1.100/hosts/{id}" [
+   { "sensors" : "2" [
+      {"sensorname" : "cpu"},
+      {"sensorname" : "ram"},
+   ]}
+]}
+
+* Ram zużycie dla konkretnego hosta
+Używane : GET
+URI: 
+{home}/hosts/{id}/ram
+
+Odpowiedź (JSON):
+
+ {"hostid" : "{id}", "hostname": "h{id}", "href" : "http://10.0.1.100/hosts/{id}" [
+   { "sensor" : "1" [
+      {"sensorname" : "ram"[{
+         "rusage1" : "XXXX" 
+       }        
+     ]}
+   ]}
+]}
+
+* Ram zużycie dla grupy  hostów
+Używane : GET
+URI: 
+{home}/hosts/{id1};{id2};{id3}/ram
+
+Odpowiedź (JSON):
+
+{"hosts" : "3" [{
+ {"hostid" : "{id1}", "hostname": "h{id1}", "href" : "http://10.0.1.100/hosts/{id1}" [
+   { "sensor" : "1" [
+      {"sensorname" : "ram"[{
+         "rusage1" : "XXXX" 
+       }        
+     ]}
+   ]}
+]}
+ {"hostid" : "{id2}", "hostname": "h{id2}", "href" : "http://10.0.1.100/hosts/{id2}" [
+   { "sensor" : "1" [
+      {"sensorname" : "ram"[{
+         "rusage1" : "XXXX" 
+       }        
+     ]}
+   ]}
+]}
+}
+
+
+* RAM - 100 ostatnich pomiarów dla hosta
+Używane : GET
+URI: 
+{home}/hosts/{id}/ram/range[&n=100]
+
+Odpowiedź (JSON):
+
+ {"hostid" : "{id}", "hostname": "h{id}", "href" : "http://10.0.1.100/hosts/{id}" [
+   { "sensor" : "1" [
+      {"sensorname" : "ram"[{
+         "rusage1" : "XXXX",
+         "rusage2" : "XXXX",
+         "rusage3" : "XXXX",
+         "rusage4" : "XXXX",
+            .......... 
+       }        
+     ]}
+   ]}
+]}
+
 * CPU/id pomiar CPU dla hosta o id
 * Resources 100 ostatnich pomiarów
 * Resources/id 100 ostatnich pomiarów dla hosta
