@@ -4,14 +4,14 @@ Przechowywane są również widoki zdefiniowane przez użytkowników systemu ora
 Po stronie bazy danych znajduje się również agregacja danych pomiarowych.
 
 #### Technologia
-Microsoft SQL Server
+Microsoft SQL Server/MySQL
 
 #### Struktura
 Propozycja struktury tabel i kolumn: 
 * users - użytkownicy
     + id 
     + login
-    + password (hasz SHA-3)
+    + password (hasz SHA-2)
     + mail
     + superuser
     + status
