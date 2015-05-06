@@ -6,14 +6,11 @@ Do działań sensora zaliczamy:
 2. Zakończenie działania na polecenie Monitora (polecenie STOP, HALT lub inne przesłane przez REST).  
 3. Wstrzymanie działania na określony czas (do rozważenia).  
 
-## Technologie
-Sensor będzie wymagał użycia szeregu bibliotek python'a:  
-**UDP**:     biblioteka standardowa  
-**Json**:    biblioteka standardowa  
-**REST**:    biblioteka standardowa  
-**Sensory**: PySensors 0.0.3 (lub alternatywnie standardowych takich jak: platform, socket, etc.)
+Używamy pythona w wersji **3.4**!
+WAŻNE: potrzebukemy biblioteki requests oraz psutil
 
-Używamy pythona w wersji **2.7.9**!
+Sensor ucruchamiamy poleceniem:
+python SystemLoad configuration/config-system-load
 
 ## Przydatne linki
 https://docs.python.org/2/library/platform.html
