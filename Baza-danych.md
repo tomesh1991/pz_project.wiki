@@ -6,36 +6,5 @@ Po stronie bazy danych znajduje się również agregacja danych pomiarowych.
 #### Technologia
 Microsoft SQL Server/MySQL
 
-#### Struktura
-Propozycja struktury tabel i kolumn: 
-* users - użytkownicy
-    + id 
-    + login
-    + password (hasz SHA-2)
-    + mail
-    + superuser
-    + status
-* hosts - maszyny (sensory)
-    + id
-    + name
-    + ip_addr
-    + status
-* measurements (pomiary)
-    + id
-    + host_id
-    + timestamp
-    + load_cpu
-    + load_mem
-* views (widoki zdefiniowane przez użytkowników)
-    + id
-    + user_id
-    + type
-    + view_query
-    + status
-* syslog (log systemu)
-    + id
-    + timestamp
-    + event
-
-#### Funkcje/procedury
-TO DO...
+#### Model
+[UML model of database](https://www.lucidchart.com/publicSegments/view/554e1ed9-3670-47c9-aff5-7b9b0a00ce79)
