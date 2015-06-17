@@ -1,4 +1,4 @@
-Programowanie zespołowe 2015 
+Programowanie zespołowe 2015
 Podręcznik instalacji
 
 
